@@ -1848,12 +1848,17 @@
     },
     {
       "date": "2027-01-01",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2027-01-02",
       "level": 0,
       "count": 0
     }
   ],
   "stats": {
-    "total": 203,
+    "total": 204,
     "current_streak": 0,
     "longest_streak": 131,
     "busiest_day": "Friday"
